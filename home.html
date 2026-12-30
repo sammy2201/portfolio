@@ -15,10 +15,17 @@
         <span class="brand-mark">ST</span>
         <span>Sanmay</span>
       </a>
+      <input class="menu-toggle-input" type="checkbox" id="menu-toggle" />
+      <label class="menu-toggle" for="menu-toggle">
+        <span></span>
+        <span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </label>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
         <a href="#art">Art</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -29,10 +36,20 @@
         <div class="hero-grid">
           <div class="hero-copy">
             <p class="eyebrow">Based in Sweden</p>
-            <h1>Sanmay Bhavanish Thota</h1>
+            <h1>
+              <span>Sanmay</span>
+              <span>Bhavanish</span>
+              <span>Thota</span>
+            </h1>
             <p class="hero-role">
-              Software Developer and Full-Stack Developer building practical,
-              secure, and scalable digital products.
+              Software Engineer building secure, scalable applications across
+              cloud, backend and AI-driven systems.
+            </p>
+            <p class="hero-focus">
+              <span>Backend Engineering</span>
+              <span>Cloud Infrastructure</span>
+              <span>Cybersecurity</span>
+              <span>AI/ML</span>
             </p>
             <div class="hero-actions">
               <a class="button primary" href="#projects">View Projects</a>
@@ -43,17 +60,29 @@
 
           <div class="hero-panel" aria-label="Profile summary">
             <div class="portrait">
+              <div class="sculpture-stage" aria-hidden="true">
+                <div class="sculpture">
+                  <span class="sculpture-ring ring-x"></span>
+                  <span class="sculpture-ring ring-y"></span>
+                  <span class="sculpture-beam beam-one"></span>
+                  <span class="sculpture-cube">
+                    <span class="cube-face cube-front"></span>
+                    <span class="cube-face cube-back"></span>
+                    <span class="cube-face cube-left"></span>
+                    <span class="cube-face cube-right"></span>
+                    <span class="cube-face cube-top"></span>
+                    <span class="cube-face cube-bottom"></span>
+                  </span>
+                </div>
+              </div>
               <img
                 src="images/profile.png"
                 alt="Sanmay Bhavanish Thota"
                 class="profile-image" />
             </div>
             <div class="signal-card">
-              <strong>Focus</strong>
-              <span
-                >Full-stack systems, cloud deployment, security testing,
-                AI/ML</span
-              >
+              <strong>Areas of focus</strong>
+              <span>Backend engineering · Cloud systems · Cybersecurity · AI/ML</span>
             </div>
             <div class="metric-row">
               <div>
@@ -100,6 +129,7 @@
           <h2>Recent work</h2>
         </div>
 
+        <div class="timeline">
           <article class="timeline-item">
             <div class="timeline-date">Aug 2026 - Present</div>
             <div class="timeline-content">
@@ -327,6 +357,83 @@
         </div>
       </section>
 
+      <section class="section research-section" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research</p>
+          <h2>Research across security and AI systems.</h2>
+        </div>
+        <div class="research-layout">
+          <article class="research-entry">
+            <div class="research-entry-heading">
+              <h3>
+                Thesis: Evaluating and comparing the web application security
+                testing tools: Identifying and Applying Key Metrics
+              </h3>
+              <a
+                class="research-link"
+                href="https://www.diva-portal.org/smash/record.jsf?pid=diva2:1875457"
+                >Read thesis <span>↗</span></a
+              >
+            </div>
+            <ul>
+              <li>
+                Conducted a literature review of 47 relevant studies,
+                identifying 37 initial evaluation metrics and refining them to
+                35 through semi-structured interviews with security experts.
+              </li>
+              <li>
+                Interviewed experienced security professionals, including OWASP
+                community leaders and the ZAP Project Lead, using thematic
+                analysis to validate and refine the metrics.
+              </li>
+              <li>
+                Conducted experiments in a Kali Linux environment using the
+                OWASP Benchmark.
+              </li>
+              <li>
+                Evaluated Burp Suite, Acunetix, and OWASP ZAP by comparing
+                vulnerability detection capabilities and limitations.
+              </li>
+            </ul>
+          </article>
+
+          <article class="research-entry">
+            <div class="research-entry-heading">
+              <h3>
+                A Comparative Study of Standalone LLM Generation and Multimodal
+                RAG for Mathematical Explanations
+              </h3>
+              <a
+                class="research-link"
+                href="https://zenodo.org/records/25724132"
+                >View study <span>↗</span></a
+              >
+            </div>
+            <ul>
+              <li>
+                Designed and conducted an empirical study comparing standalone
+                LLM-generated mathematical explanations with textbook-grounded
+                multimodal RAG explanations using 20 questions from a Class X
+                mathematics textbook.
+              </li>
+              <li>
+                Implemented a Python multimodal RAG pipeline using PDF text
+                extraction, semantic chunking, vector embeddings,
+                similarity-based retrieval, and textbook page images.
+              </li>
+              <li>
+                Compared LLM and multimodal RAG explanations through human
+                evaluation with 20 participants.
+              </li>
+              <li>
+                Analysed participant feedback to identify what makes
+                mathematical explanations clear and useful.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
       <section class="contact-section" id="contact">
         <div>
           <p class="eyebrow">Contact</p>
@@ -346,6 +453,7 @@
           >
           <a href="https://github.com/sammy2201">GitHub</a>
           <a href="https://www.instagram.com/sanmay_sam">Instagram</a>
+          <a href="Thota.pdf" download>Download CV</a>
         </div>
       </section>
     </main>
